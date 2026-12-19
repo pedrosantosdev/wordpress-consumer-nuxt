@@ -29,7 +29,7 @@ export default defineNuxtConfig({
 
 	modules: [
 		'@pinia/nuxt',
-		'@pinia-plugin-persistedstate/nuxt',
+		'pinia-plugin-persistedstate/nuxt',
 		'@nuxtjs/color-mode',
 		'@nuxtjs/tailwindcss',
 		'nuxt-icons',
@@ -40,7 +40,7 @@ export default defineNuxtConfig({
 		'@nuxt/eslint',
 	],
 
-	piniaPersistedstate: {
+	piniaPluginPersistedstate: {
 		cookieOptions: {
 			sameSite: 'strict',
 			maxAge: 3 * 24 * 3600,
