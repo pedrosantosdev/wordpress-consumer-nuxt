@@ -190,7 +190,7 @@ export const useAuthStore = defineStore('auth', {
 			Date.parse(state.expiresAt) < new Date().getTime(),
 	},
 	persist: {
-		paths: ['token', 'expiresAt', 'refreshToken'],
+		pick: ['token', 'expiresAt', 'refreshToken'],
 	},
 })
 

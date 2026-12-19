@@ -429,16 +429,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@clack/core@npm:1.0.0-alpha.7":
-  version: 1.0.0-alpha.7
-  resolution: "@clack/core@npm:1.0.0-alpha.7"
-  dependencies:
-    picocolors: "npm:^1.0.0"
-    sisteransi: "npm:^1.0.5"
-  checksum: 10c0/e3d706101c57252d41c77abfb16d1f163bc9e4b81cacbc70c022a859c500ceb7024049d8ff907c8869dcaa9e141e4ef6bb57b83c46027fcdc188072f7b0cc728
-  languageName: node
-  linkType: hard
-
 "@clack/core@npm:1.4.3":
   version: 1.4.3
   resolution: "@clack/core@npm:1.4.3"
@@ -460,18 +450,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@clack/prompts@npm:1.0.0-alpha.9":
-  version: 1.0.0-alpha.9
-  resolution: "@clack/prompts@npm:1.0.0-alpha.9"
-  dependencies:
-    "@clack/core": "npm:1.0.0-alpha.7"
-    picocolors: "npm:^1.0.0"
-    sisteransi: "npm:^1.0.5"
-  checksum: 10c0/e3022a5cf8e07661628a46f6cc811c2f8f03fb49e5d5a1b6243f08960264f5a61fc9546a348eb2fe0e8fdfb15c4bbea78474291d06a0eb153ea9e491ae42b116
-  languageName: node
-  linkType: hard
-
-"@clack/prompts@npm:1.7.0, @clack/prompts@npm:^1.7.0":
+"@clack/prompts@npm:^1.7.0":
   version: 1.7.0
   resolution: "@clack/prompts@npm:1.7.0"
   dependencies:
@@ -1409,18 +1388,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@nuxt/devtools-kit@npm:^2.7.0":
-  version: 2.7.0
-  resolution: "@nuxt/devtools-kit@npm:2.7.0"
-  dependencies:
-    "@nuxt/kit": "npm:^3.19.3"
-    execa: "npm:^8.0.1"
-  peerDependencies:
-    vite: ">=6.0"
-  checksum: 10c0/13fd0fd18cf450ea00790a85801b763975e41cabcc4d9e582903307dbf70b7eadf957daa63f24628a01254c203e5de893ad313a8e3d61132f5074e32fe45eb8f
-  languageName: node
-  linkType: hard
-
 "@nuxt/devtools-kit@npm:^3.4.1":
   version: 3.4.1
   resolution: "@nuxt/devtools-kit@npm:3.4.1"
@@ -1580,7 +1547,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@nuxt/kit@npm:^3.12.2, @nuxt/kit@npm:^3.16.0, @nuxt/kit@npm:^3.19.3, @nuxt/kit@npm:^3.20.2, @nuxt/kit@npm:^3.21.10":
+"@nuxt/kit@npm:^3.16.0":
   version: 3.21.11
   resolution: "@nuxt/kit@npm:3.21.11"
   dependencies:
@@ -1877,143 +1844,6 @@ __metadata:
   bin:
     nuxt-telemetry: bin/nuxt-telemetry.mjs
   checksum: 10c0/143c0e19d3be0a936bc92e6e643bc0003400f796b2fe13ebb3784f6a615221a7b76eb458ea633dd9787281aeebe03f9783d9c877e284692f0e9d04bce7f75b76
-  languageName: node
-  linkType: hard
-
-"@nuxt/test-utils@npm:>=3.13.1, @nuxt/test-utils@npm:^4.0.0":
-  version: 4.1.0
-  resolution: "@nuxt/test-utils@npm:4.1.0"
-  dependencies:
-    "@clack/prompts": "npm:1.7.0"
-    "@nuxt/devtools-kit": "npm:^2.7.0"
-    "@nuxt/kit": "npm:^3.21.10"
-    c12: "npm:^3.3.4"
-    consola: "npm:^3.4.2"
-    defu: "npm:^6.1.7"
-    destr: "npm:^2.0.5"
-    estree-walker: "npm:^3.0.3"
-    exsolve: "npm:^1.1.0"
-    fake-indexeddb: "npm:^6.2.5"
-    get-port-please: "npm:^3.2.0"
-    h3: "npm:^1.15.11"
-    local-pkg: "npm:^1.2.1"
-    magic-string: "npm:^1.1.0"
-    node-fetch-native: "npm:^1.6.7"
-    node-mock-http: "npm:^1.0.4"
-    nypm: "npm:^0.6.8"
-    ofetch: "npm:^1.5.1"
-    pathe: "npm:^2.0.3"
-    perfect-debounce: "npm:^2.1.0"
-    radix3: "npm:^1.1.2"
-    scule: "npm:^1.3.0"
-    std-env: "npm:^4.2.0"
-    tinyexec: "npm:^1.2.4"
-    ufo: "npm:^1.6.4"
-    unplugin: "npm:^3.3.0"
-    vitest-environment-nuxt: "npm:2.0.0"
-    vue: "npm:^3.5.40"
-  peerDependencies:
-    "@cucumber/cucumber": ">=11.0.0"
-    "@jest/globals": ">=30.0.0"
-    "@playwright/test": ^1.43.1
-    "@testing-library/vue": ^8.0.1
-    "@vue/test-utils": ^2.4.2
-    h3-next: ">=2.0.1-rc.22"
-    happy-dom: ">=20.0.11"
-    jsdom: ">=27.4.0"
-    playwright-core: ^1.43.1
-    vitest: ^4.0.2
-  peerDependenciesMeta:
-    "@cucumber/cucumber":
-      optional: true
-    "@jest/globals":
-      optional: true
-    "@playwright/test":
-      optional: true
-    "@testing-library/vue":
-      optional: true
-    "@vitest/ui":
-      optional: true
-    "@vue/test-utils":
-      optional: true
-    h3-next:
-      optional: true
-    happy-dom:
-      optional: true
-    jsdom:
-      optional: true
-    playwright-core:
-      optional: true
-    vitest:
-      optional: true
-  checksum: 10c0/e1ab989f3b6ad5a56bae9ff78d2eec6ea427dfc77c3f8836a0269bc3a0d96ea4e9c0338f3d5ad82eb0cf54e19ae6ca4aa0a4f50853c463cb7cb7c488890ed064
-  languageName: node
-  linkType: hard
-
-"@nuxt/test-utils@npm:^3.23.0":
-  version: 3.23.0
-  resolution: "@nuxt/test-utils@npm:3.23.0"
-  dependencies:
-    "@clack/prompts": "npm:1.0.0-alpha.9"
-    "@nuxt/kit": "npm:^3.20.2"
-    c12: "npm:^3.3.3"
-    consola: "npm:^3.4.2"
-    defu: "npm:^6.1.4"
-    destr: "npm:^2.0.5"
-    estree-walker: "npm:^3.0.3"
-    exsolve: "npm:^1.0.8"
-    fake-indexeddb: "npm:^6.2.5"
-    get-port-please: "npm:^3.2.0"
-    h3: "npm:^1.15.4"
-    h3-next: "npm:h3@^2.0.1-rc.7"
-    local-pkg: "npm:^1.1.2"
-    magic-string: "npm:^0.30.21"
-    node-fetch-native: "npm:^1.6.7"
-    node-mock-http: "npm:^1.0.4"
-    nypm: "npm:^0.6.2"
-    ofetch: "npm:^1.5.1"
-    pathe: "npm:^2.0.3"
-    perfect-debounce: "npm:^2.0.0"
-    radix3: "npm:^1.1.2"
-    scule: "npm:^1.3.0"
-    std-env: "npm:^3.10.0"
-    tinyexec: "npm:^1.0.2"
-    ufo: "npm:^1.6.1"
-    unplugin: "npm:^2.3.11"
-    vitest-environment-nuxt: "npm:^1.0.1"
-    vue: "npm:^3.5.26"
-  peerDependencies:
-    "@cucumber/cucumber": ^10.3.1 || >=11.0.0
-    "@jest/globals": ^29.5.0 || >=30.0.0
-    "@playwright/test": ^1.43.1
-    "@testing-library/vue": ^7.0.0 || ^8.0.1
-    "@vue/test-utils": ^2.4.2
-    happy-dom: "*"
-    jsdom: "*"
-    playwright-core: ^1.43.1
-    vitest: ^3.2.0
-  peerDependenciesMeta:
-    "@cucumber/cucumber":
-      optional: true
-    "@jest/globals":
-      optional: true
-    "@playwright/test":
-      optional: true
-    "@testing-library/vue":
-      optional: true
-    "@vitest/ui":
-      optional: true
-    "@vue/test-utils":
-      optional: true
-    happy-dom:
-      optional: true
-    jsdom:
-      optional: true
-    playwright-core:
-      optional: true
-    vitest:
-      optional: true
-  checksum: 10c0/0a4af0d7e2245a791407f4cd3cf3dfb0c38cfb460e7717ffdc1c12f4c12d6faeaa4d78b55ffedf2aa670e196874b301ac69f6f9979123fcc17998407ade49397
   languageName: node
   linkType: hard
 
@@ -2610,19 +2440,6 @@ __metadata:
     "@parcel/watcher-win32-x64":
       optional: true
   checksum: 10c0/0d6799bdf7d59a1ab5e4a79859035f387a66078586d9543eef0b9bd01c9d61cebe3b64eb96f0bd1f8bf50f07ed7266a1628604b66dc63025a3cee19be2e60d65
-  languageName: node
-  linkType: hard
-
-"@pinia-plugin-persistedstate/nuxt@npm:^1.2.1":
-  version: 1.2.1
-  resolution: "@pinia-plugin-persistedstate/nuxt@npm:1.2.1"
-  dependencies:
-    "@nuxt/kit": "npm:^3.12.2"
-    defu: "npm:^6.1.4"
-    pinia-plugin-persistedstate: "npm:>=3.2.1"
-  peerDependencies:
-    "@pinia/nuxt": ^0.5.0
-  checksum: 10c0/bd2f33777ff82d842ee28f74fbe5d6a8d4ba13305fa75f953e0ac3f0b914c9a5c4486a39e971537b63cfd21dfb642a2424ea8b63485e1503911599d0bef3624c
   languageName: node
   linkType: hard
 
@@ -5057,7 +4874,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"c12@npm:^3.0.2, c12@npm:^3.3.3, c12@npm:^3.3.4":
+"c12@npm:^3.0.2, c12@npm:^3.3.4":
   version: 3.3.4
   resolution: "c12@npm:3.3.4"
   dependencies:
@@ -6662,7 +6479,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"exsolve@npm:^1.0.8, exsolve@npm:^1.1.0, exsolve@npm:^1.1.1":
+"exsolve@npm:^1.0.8, exsolve@npm:^1.1.1":
   version: 1.1.1
   resolution: "exsolve@npm:1.1.1"
   checksum: 10c0/0b157a7600408bd356ff78cff5ad9c8c0dd7ca5e7f246216c3c9b66196e76277d3130021122b9c5078a3462751fd7aa988fe3dc1e3b80c79cb873c1623f628e1
@@ -6673,13 +6490,6 @@ __metadata:
   version: 1.2.0
   resolution: "exsolve@npm:1.2.0"
   checksum: 10c0/55da27c4a8300bca8588c3242b1a5bb7c834f083d542b6302709b3ceb41f747866b84fa8a86a6735763f01a20e11223615b8204122fad6782181b54e34031a63
-  languageName: node
-  linkType: hard
-
-"fake-indexeddb@npm:^6.2.5":
-  version: 6.2.5
-  resolution: "fake-indexeddb@npm:6.2.5"
-  checksum: 10c0/6c5e2fe84a61daa06d7ad63699d1041fe61847f15f92db12415634b3db94f363a64be9e08a3c3c4434af9c3c0132086b85c4d5dc5e8e06edae1e7daf70ce1f3c
   languageName: node
   linkType: hard
 
@@ -7156,7 +6966,24 @@ __metadata:
   languageName: node
   linkType: hard
 
-"h3-next@npm:h3@^2.0.1-rc.7, h3@npm:^2.0.1-rc.26":
+"h3@npm:^1.15.1, h3@npm:^1.15.11":
+  version: 1.15.11
+  resolution: "h3@npm:1.15.11"
+  dependencies:
+    cookie-es: "npm:^1.2.3"
+    crossws: "npm:^0.3.5"
+    defu: "npm:^6.1.6"
+    destr: "npm:^2.0.5"
+    iron-webcrypto: "npm:^1.2.1"
+    node-mock-http: "npm:^1.0.4"
+    radix3: "npm:^1.1.2"
+    ufo: "npm:^1.6.3"
+    uncrypto: "npm:^0.1.3"
+  checksum: 10c0/6ccb421b9f92e02e6330c2b6697b18ef18e9550e4a1708f224ca517c40ecd201cd00967d0feb26e718595e86e985edec1755933cf8792d34fb8504f1c7cc261d
+  languageName: node
+  linkType: hard
+
+"h3@npm:^2.0.1-rc.26":
   version: 2.0.1-rc.29
   resolution: "h3@npm:2.0.1-rc.29"
   dependencies:
@@ -7173,23 +7000,6 @@ __metadata:
   bin:
     h3: bin/h3.mjs
   checksum: 10c0/1c5801977ca6414f5f0c858477841e6a12434381dd5c3902b1c14b9e3193978030dfdcb0cde17bda23809bf49e8d04858d593280aa857bde9fa7219080c89a6d
-  languageName: node
-  linkType: hard
-
-"h3@npm:^1.15.1, h3@npm:^1.15.11, h3@npm:^1.15.4":
-  version: 1.15.11
-  resolution: "h3@npm:1.15.11"
-  dependencies:
-    cookie-es: "npm:^1.2.3"
-    crossws: "npm:^0.3.5"
-    defu: "npm:^6.1.6"
-    destr: "npm:^2.0.5"
-    iron-webcrypto: "npm:^1.2.1"
-    node-mock-http: "npm:^1.0.4"
-    radix3: "npm:^1.1.2"
-    ufo: "npm:^1.6.3"
-    uncrypto: "npm:^0.1.3"
-  checksum: 10c0/6ccb421b9f92e02e6330c2b6697b18ef18e9550e4a1708f224ca517c40ecd201cd00967d0feb26e718595e86e985edec1755933cf8792d34fb8504f1c7cc261d
   languageName: node
   linkType: hard
 
@@ -9120,19 +8930,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"nypm@npm:^0.6.2, nypm@npm:^0.6.8":
-  version: 0.6.9
-  resolution: "nypm@npm:0.6.9"
-  dependencies:
-    citty: "npm:^0.2.2"
-    pathe: "npm:^2.0.3"
-    tinyexec: "npm:^1.2.4"
-  bin:
-    nypm: ./dist/cli.mjs
-  checksum: 10c0/8014c1842e554531a5092bae9f483d22413fe5f68fd2e15e74a2b7dc5b94e36cac836b9ebe9a70fd7ccba65a663c517c98663368f5b5e48d6bc65d74f0752d72
-  languageName: node
-  linkType: hard
-
 "object-assign@npm:^4.0.1":
   version: 4.1.1
   resolution: "object-assign@npm:4.1.1"
@@ -9661,7 +9458,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"pinia-plugin-persistedstate@npm:>=3.2.1":
+"pinia-plugin-persistedstate@npm:^4.7.1":
   version: 4.7.1
   resolution: "pinia-plugin-persistedstate@npm:4.7.1"
   dependencies:
@@ -10530,12 +10327,10 @@ __metadata:
   resolution: "root-workspace-0b6124@workspace:."
   dependencies:
     "@nuxt/eslint": "npm:^1.17.0"
-    "@nuxt/test-utils": "npm:^3.23.0"
     "@nuxtjs/color-mode": "npm:^4.2.0"
     "@nuxtjs/device": "npm:^4.0.0"
     "@nuxtjs/i18n": "npm:^10.8.0"
     "@nuxtjs/tailwindcss": "npm:^6.14.0"
-    "@pinia-plugin-persistedstate/nuxt": "npm:^1.2.1"
     "@pinia/nuxt": "npm:^1.0.4"
     "@pinia/testing": "npm:^2.0.3"
     "@testing-library/vue": "npm:^8.1.0"
@@ -10549,6 +10344,7 @@ __metadata:
     nuxt: "npm:^4.7.1"
     nuxt-icons: "npm:^4.0.0"
     pinia: "npm:^4.1.1"
+    pinia-plugin-persistedstate: "npm:^4.7.1"
     prettier: "npm:^3.10.3"
     sanitize-html: "npm:^2.19.0"
     sass: "npm:^2.2.0"
@@ -10990,13 +10786,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"std-env@npm:^3.10.0":
-  version: 3.10.0
-  resolution: "std-env@npm:3.10.0"
-  checksum: 10c0/1814927a45004d36dde6707eaf17552a546769bc79a6421be2c16ce77d238158dfe5de30910b78ec30d95135cc1c59ea73ee22d2ca170f8b9753f84da34c427f
-  languageName: node
-  linkType: hard
-
 "std-env@npm:^4.2.0":
   version: 4.2.0
   resolution: "std-env@npm:4.2.0"
@@ -11341,7 +11130,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tinyexec@npm:^1.0.2, tinyexec@npm:^1.2.4":
+"tinyexec@npm:^1.2.4":
   version: 1.3.0
   resolution: "tinyexec@npm:1.3.0"
   checksum: 10c0/e9b89f97489d2aab2cef408da279e6b32547e738d1275032ccb8fd0028a006d93eb70fc51c6cffd9fc2f5aca6c2a273d8b6f73b52d46ee5116da6b94969ef958
@@ -12267,24 +12056,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vitest-environment-nuxt@npm:2.0.0":
-  version: 2.0.0
-  resolution: "vitest-environment-nuxt@npm:2.0.0"
-  dependencies:
-    "@nuxt/test-utils": "npm:^4.0.0"
-  checksum: 10c0/ff1e4ae9f05aef4bf5cef5c9017c443e34adc17cca2fe8e39a1d8253920dd1de61f1ef07d6542266b81f35c0d610a4e9f5eb1a9b488ed428dbac3037e0ef8bae
-  languageName: node
-  linkType: hard
-
-"vitest-environment-nuxt@npm:^1.0.1":
-  version: 1.0.1
-  resolution: "vitest-environment-nuxt@npm:1.0.1"
-  dependencies:
-    "@nuxt/test-utils": "npm:>=3.13.1"
-  checksum: 10c0/453e36926799fb9914a7087488d5ad7ac3974762fbbe576c5735edc984ab377d403fa374bbd6e17cc891a41a191d0339371cb725ee75e65f81a25e6759affa99
-  languageName: node
-  linkType: hard
-
 "vitest@npm:^5.1.2":
   version: 5.1.2
   resolution: "vitest@npm:5.1.2"
@@ -12498,24 +12269,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vue@npm:^3.5.26, vue@npm:^3.5.40, vue@npm:~3.5.34":
-  version: 3.5.41
-  resolution: "vue@npm:3.5.41"
-  dependencies:
-    "@vue/compiler-dom": "npm:3.5.41"
-    "@vue/compiler-sfc": "npm:3.5.41"
-    "@vue/runtime-dom": "npm:3.5.41"
-    "@vue/server-renderer": "npm:3.5.41"
-    "@vue/shared": "npm:3.5.41"
-  peerDependencies:
-    typescript: "*"
-  peerDependenciesMeta:
-    typescript:
-      optional: true
-  checksum: 10c0/356fa6d56ff1aa5c436d5db8f9d257e548b0af6c8fb9c6aee0e8eda17f8adc8db846d36c10a3854c7325ac99e825c904bbb61cd710fd8101da144b055e6f7dcf
-  languageName: node
-  linkType: hard
-
 "vue@npm:^3.5.46":
   version: 3.5.46
   resolution: "vue@npm:3.5.46"
@@ -12531,6 +12284,24 @@ __metadata:
     typescript:
       optional: true
   checksum: 10c0/35293e4097b2accf18dcaea51d123bf6738aef635c9a129c09efe4e0c2ecaa7b3aefc6f59969006ac71ff3be2d1ac93740396350d04b9490f1aac3df3fa171cc
+  languageName: node
+  linkType: hard
+
+"vue@npm:~3.5.34":
+  version: 3.5.41
+  resolution: "vue@npm:3.5.41"
+  dependencies:
+    "@vue/compiler-dom": "npm:3.5.41"
+    "@vue/compiler-sfc": "npm:3.5.41"
+    "@vue/runtime-dom": "npm:3.5.41"
+    "@vue/server-renderer": "npm:3.5.41"
+    "@vue/shared": "npm:3.5.41"
+  peerDependencies:
+    typescript: "*"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10c0/356fa6d56ff1aa5c436d5db8f9d257e548b0af6c8fb9c6aee0e8eda17f8adc8db846d36c10a3854c7325ac99e825c904bbb61cd710fd8101da144b055e6f7dcf
   languageName: node
   linkType: hard
 
